@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Soft, harmonious muted rosewood background -->
+  <rect width="64" height="64" rx="18" fill="#963656"/>
+
+  <!-- Clean, minimal MA monogram in pure white -->
+  <path d="M12.5 42V22h3.4l6.3 11.2L28.5 22h3.4v20h-3.1V27.6l-5.6 9.8h-2l-5.6-9.8V42h-3.1z" fill="#ffffff"/>
+  <path d="M35.2 42L41.4 22h3.2L50.8 42h-3.2l-1.2-4.2h-6.8L38.4 42h-3.2zm5.2-7h5.2l-2.6-8.8L40.4 35z" fill="#ffffff"/>
+
+  <!-- Single subtle champagne-gold accent dot (echoing Mariem.) -->
+  <circle cx="53.5" cy="40" r="2.3" fill="#ebd08c"/>
+</svg>
